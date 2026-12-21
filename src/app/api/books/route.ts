@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 
 // Sample book data (in a real app, use a database)
-let books = [
+const books = [
   { id: 1, title: "1984", author: "George Orwell", year: 1949, description: "Dystopian novel" },
   { id: 2, title: "To Kill a Mockingbird", author: "Harper Lee", year: 1960, description: "Novel about justice" },
 ];
